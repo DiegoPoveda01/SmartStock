@@ -1,14 +1,34 @@
-# SmartStock
+# SmartStock - AI-Powered Inventory Management System
 
-Plataforma inteligente de gestión de inventarios que pronostica demanda y recomienda reabastecimientos para reducir quiebres y sobrestock en PyMEs.
+![SmartStock Logo](https://img.shields.io/badge/SmartStock-AI%20Inventory-blue?style=for-the-badge)
 
-## Características (MVP)
-- CRUD de productos y registro de ventas.
-- Ingesta masiva de ventas (bulk endpoint /sales/bulk).
-- Pronóstico de demanda (pipeline Prophet → ARIMA → Regresión) [pendiente en esta fase].
-- Cálculo de sugerencia de reabastecimiento (lead time + safety stock) [pendiente].
-- API REST estandarizada y versionada (`/api/v1`).
-- Arquitectura modular (routers, services, repositories, forecasting).
+SmartStock es una aplicación web inteligente de gestión de inventario basada en Inteligencia Artificial, diseñada específicamente para pequeñas y medianas empresas (PYMES). Combina técnicas avanzadas de machine learning con una interfaz de usuario intuitiva para optimizar la gestión de inventarios.
+
+## 🚀 Características Principales
+
+### 🧠 Inteligencia Artificial
+- **Pronóstico de Demanda**: Utiliza Prophet y ARIMA para predecir demandas futuras
+- **Recomendaciones Automáticas**: Sugerencias inteligentes de reabastecimiento
+- **Modelos Adaptativos**: Fallback automático entre Prophet → ARIMA → Regresión naíve
+- **Safety Stock**: Cálculo automático basado en z-score con configuración personalizable
+
+### 📊 Dashboard y Métricas
+- **Métricas en Tiempo Real**: Total de productos, ventas, pronósticos activos
+- **Visualizaciones Interactivas**: Gráficos de demanda y pronósticos con Recharts
+- **Estado de Inventario**: Indicadores visuales de stock bajo y productos sin stock
+- **Historial de Ventas**: Seguimiento detallado de transacciones
+
+### 🔧 Gestión de Productos
+- **CRUD Completo**: Crear, leer, actualizar y eliminar productos
+- **Información Detallada**: SKU, categorías, costos, lead times, puntos de reorden
+- **Vista Individual**: Detalles completos con pronósticos y recomendaciones
+- **Búsqueda y Filtrado**: Navegación eficiente del inventario
+
+### 🌐 API REST Completa
+- **FastAPI Backend**: API asíncrona de alto rendimiento
+- **Documentación Automática**: Swagger UI y ReDoc incluidos
+- **Arquitectura Modular**: Repositorios, servicios y controladores separados
+- **Validación Robusta**: Schemas Pydantic para todas las operaciones
 
 ## Estructura del Proyecto (Backend)
 ```
