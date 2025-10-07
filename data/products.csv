@@ -1,0 +1,6 @@
+sku,name,category,current_stock,lead_time_days,unit_cost
+P-1001,Café Molido 500g,Bebidas,120,5,3.50
+P-1002,Té Verde 200g,Bebidas,80,7,2.80
+P-1003,Azúcar Orgánica 1kg,Alimentos,200,10,1.90
+P-1004,Aceite de Oliva 500ml,Alimentos,60,12,5.40
+P-1005,Galletas Avena 250g,Snacks,150,6,1.20
