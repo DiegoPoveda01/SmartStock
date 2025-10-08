@@ -16,3 +16,8 @@ def get_db():
         yield db
     finally:
         db.close()
+
+def create_tables():
+    """Crear todas las tablas de la base de datos"""
+    from ..models import product, sale  # Import models to register them
+    Base.metadata.create_all(bind=engine)
